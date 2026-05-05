@@ -1,0 +1,14 @@
+[Unit]
+Description=LiveSync CouchDB Shim
+After=network.target
+
+[Service]
+Type=simple
+User=youruser
+WorkingDirectory=/opt/livesync-shim
+EnvironmentFile=/opt/livesync-shim/.env
+ExecStart=/opt/livesync-shim/.venv/bin/livesync-shim
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
