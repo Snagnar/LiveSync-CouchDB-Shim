@@ -1,0 +1,1 @@
+# LiveSync-CouchDB-Shim
